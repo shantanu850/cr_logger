@@ -39,3 +39,5 @@
 
 # Web related
 lib/generated_plugin_registrant.dart
+config.bat
+node_modules
